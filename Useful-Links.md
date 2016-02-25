@@ -5,3 +5,8 @@ https://build.phonegap.com/apps
 https://loop.dcu.ie/pluginfile.php/558702/mod_resource/content/1/Project_Supervision_Form.pdf
 http://www.go4expert.com/articles/step-step-guide-sending-data-android-t30182/
 https://www.londonappdeveloper.com/how-to-use-git-hub-with-android-studio/
+http://androidexample.com/Relative_Layout_Basics_-_Android_Example/index.php?view=article_discription&aid=73&aaid=97
+http://androidexample.com/LAYOUTS/index.php?view=examplecloud&scat=11
+http://stackoverflow.com/questions/18471944/how-to-get-boxes-with-shadow-on-an-android-application-ui
+http://stackoverflow.com/questions/10347846/how-to-make-a-gridlayout-fit-screen-size
+http://stackoverflow.com/questions/7887815/android-how-do-i-position-views-in-an-offset-relative-to-the-center-top-bottom
