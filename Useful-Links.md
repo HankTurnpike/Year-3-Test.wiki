@@ -10,3 +10,4 @@ http://androidexample.com/LAYOUTS/index.php?view=examplecloud&scat=11
 http://stackoverflow.com/questions/18471944/how-to-get-boxes-with-shadow-on-an-android-application-ui
 http://stackoverflow.com/questions/10347846/how-to-make-a-gridlayout-fit-screen-size
 http://stackoverflow.com/questions/7887815/android-how-do-i-position-views-in-an-offset-relative-to-the-center-top-bottom
+http://paletton.com/#uid=20D0u0kw0w0jyC+oRxVy4oIDfjr
